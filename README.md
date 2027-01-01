@@ -81,7 +81,7 @@ services or enterprise support.
 
 [1]: http://getcomposer.org/
 [2]: http://groups.google.com/group/sabredav-discuss
-[3]: https://github.com/fruux/sabre-cache/issues/
+[3]: https://github.com/sabre-io/cache/issues/
 [4]: https://fruux.com/
 [5]: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-16-simple-cache.md
 [6]: http://php.net/apcu
